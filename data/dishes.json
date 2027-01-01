@@ -26,5 +26,19 @@
     "steps": "Solja pirinca se opere i poprzi na ulju ili maslacu,\nsipas dve solje vode i u to spremljen spanac(spanac,kasika brasna,so,bel luk,mleko)\nStaviti u rernu i kad je pokupilo vodu ,pred kraj preliti sa umucena dva jaja sa pavlakom ili jogurtom,\nvratiti u rernu dok ne porumeni)",
     "note": "",
     "pairs": []
+  },
+  {
+    "id": "devils-eggs",
+    "name": "devils eggs",
+    "category": "light",
+    "store": false,
+    "strength": 4,
+    "health": 3,
+    "time": "25 min",
+    "cost": "3 €",
+    "ingredients": "6 eggs\n3 tbsp mayonnaise\n1 tsp mustard\n1 tsp vinegar or lemon juice\nSalt and pepper\nPaprika, for the top",
+    "steps": "Boil the eggs for 10 to 12 minutes, then cool them in cold water.\nPeel them, cut them in half lengthwise and take out the yolks.\nMash the yolks with the mayonnaise, mustard, vinegar, salt and pepper until smooth.\nSpoon the filling back into the egg whites and sprinkle with paprika.\nKeep in the fridge until serving.",
+    "note": "",
+    "pairs": []
   }
 ]

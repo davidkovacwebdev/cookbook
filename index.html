@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' http://localhost:4747 https://api.github.com; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cookbook</title>
+  <meta name="description" content="Dishes, ideas and a random picker.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151a17" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <main class="browse">
+      <h1 class="sr">Cookbook</h1>
+      <div class="looks" id="looks" role="group" aria-label="Look"></div>
+      <form class="find" id="find" autocomplete="off">
+        <input id="q" type="text" enterkeyhint="done" maxlength="120" placeholder="Search or add a dish" aria-label="Search or add a dish">
+      </form>
+      <div class="filters" id="filters"></div>
+      <div id="list"></div>
+      <p class="facts" id="status"></p>
+      <footer class="data">
+        <button type="button" id="export">Export backup</button>
+        <button type="button" id="import">Import backup</button>
+        <button type="button" id="token" hidden>Change token</button>
+        <input type="file" id="file" accept="application/json,.json" hidden>
+      </footer>
+    </main>
+    <section class="pane" id="pane" aria-label="Dish"></section>
+    <div class="pickbar" id="picker" role="group" aria-label="Random dish"></div>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script src="config.js"></script>
+  <script src="store.js"></script>
+  <script src="seed.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

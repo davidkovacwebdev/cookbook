@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cureci-medaljoni",
+    "name": "Cureci medaljoni",
+    "category": "meaty",
+    "store": true,
+    "strength": 6,
+    "health": 4,
+    "time": "15 min",
+    "cost": "5 €",
+    "ingredients": "Turkey medallions with cheese, 1 pack\nOil",
+    "steps": "Fry on medium heat, turning once, or bake.\nFollow the time on the pack and check they are hot all the way through.",
+    "note": "",
+    "pairs": []
+  },
+  {
+    "id": "pirinac-sa-spanacem",
+    "name": "Pirinac sa spanacem",
+    "category": "light",
+    "store": false,
+    "strength": 5,
+    "health": 2,
+    "time": "60 min",
+    "cost": "4 €",
+    "ingredients": "Solja pirinca\nUlje ili maslac\nDve solje vode\nSpanac\nKasika brasna\nSo\nBel luk\nMleko\nDva jaja\nPavlaka ili jogurt",
+    "steps": "Solja pirinca se opere i poprzi na ulju ili maslacu,\nsipas dve solje vode i u to spremljen spanac(spanac,kasika brasna,so,bel luk,mleko)\nStaviti u rernu i kad je pokupilo vodu ,pred kraj preliti sa umucena dva jaja sa pavlakom ili jogurtom,\nvratiti u rernu dok ne porumeni)",
+    "note": "",
+    "pairs": []
+  }
+]

@@ -71,7 +71,7 @@
         const body = { message: 'Update dishes', branch: BRANCH, sha: tag, content: encode(JSON.stringify(list, null, 2) + '\n') };
         return (await call('', { method: 'PUT', body: JSON.stringify(body) })).content.sha;
       },
-      tokenPage: `https://github.com/settings/personal-access-tokens/new?${new URLSearchParams({ name: 'Cookbook', target_name: repo.split('/')[0], expires_in: '366', contents: 'write' })}`
+      tokenPage: `https://github.com/settings/personal-access-tokens/new?${new URLSearchParams({ name: 'Cookbook', target_name: repo.split('/')[0], expires_in: '365', contents: 'write' })}`
     };
   };
 
